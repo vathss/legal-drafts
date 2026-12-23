@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>200 Pro Indian Legal Drafts (2026) + 3 Free Bonuses — ₹99</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #09172B;
+      --navy-900: #0F2544;
+      --navy-800: #16325B;
+      --gold-400: #E8C06A;
+      --gold-500: #C89B3C;
+      --emerald: #059669;
+      --ivory: #FAF8F3;
+      --white: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body { padding-bottom: 84px; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* 1. Vedas-Style Single-Line Sticky Top Countdown Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--navy-950);
+      color: #FEF3C7;
+      border-bottom: 1px solid rgba(200, 155, 60, 0.35);
+    }
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px 16px;
+      max-width: 1020px;
+      margin: 0 auto;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+    .timer-digits {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--gold-400);
+      letter-spacing: 0.06em;
+    }
+
+    /* 2. Minimal Brand Header (No clutter, No Buy button) */
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-500);
+      object-fit: cover;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--navy-900);
+      line-height: 1.1;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #E6BE63 0%, #BD8C2A 100%);
+      color: var(--navy-950);
+      font-weight: 800;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(189, 140, 42, 0.3);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-gold:active { transform: scale(0.98); }
+    .btn-gold:hover { filter: brightness(1.05); }
+
+    /* 3. Vedas-Style Clean Direct Hero */
+    .hero {
+      background: linear-gradient(165deg, var(--navy-950) 0%, var(--navy-900) 60%, var(--navy-800) 100%);
+      color: var(--white);
+      padding: 22px 0 32px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+    .hero-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--gold-400);
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(200, 155, 60, 0.48);
+      padding: 5px 12px;
+      border-radius: 999px;
+      line-height: 1;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 28px;
+      line-height: 1.18;
+      margin: 0 0 14px;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .hero h1 span { color: var(--gold-400); }
+
+    /* Vedas-style solid gold checkmark list */
+    .hero-checks {
+      list-style: none;
+      margin: 0 0 18px;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+    }
+    .hero-checks li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #E2E8F0;
+    }
+    .gold-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--gold-400);
+      color: var(--navy-950);
+      font-size: 12px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-media {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid rgba(200, 155, 60, 0.55);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .price-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 15px;
+    }
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .price-left {
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+    }
+    .price-now {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--gold-400);
+      line-height: 1;
+    }
+    .price-old {
+      font-size: 16px;
+      color: #94A3B8;
+      text-decoration: line-through;
+    }
+    .save-badge {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #6EE7B7;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+    .hero-cta-btn {
+      width: 100%;
+      padding: 15px 18px;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .trust-mini {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 10px;
+      font-size: 12px;
+      color: #CBD5E1;
+      font-weight: 500;
+    }
+
+    /* Desktop-only panel below hero image (100% hidden on Android/mobile) */
+    .hero-desktop-extras { display: none; }
+
+    /* Compact Sections */
+    .section { padding: 34px 0; }
+    .section-navy { background: var(--navy-900); color: var(--white); }
+    .section-white { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .section-head {
+      text-align: center;
+      margin: 0 auto 20px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-500);
+      margin-bottom: 5px;
+    }
+    .section-navy .eyebrow { color: var(--gold-400); }
+    .section-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      line-height: 1.2;
+      margin: 0;
+      color: var(--navy-900);
+    }
+    .section-navy .section-head h2 { color: var(--white); }
+
+    /* Ultra-Clean 8 Folder List */
+    .folder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .folder-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .folder-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #F1F5F9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .folder-body { min-width: 0; flex: 1; }
+    .folder-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .folder-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin: 0;
+    }
+    .folder-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      background: #FEF3C7;
+      padding: 2px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .folder-tags {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 2px 0 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Vedas-Style Bonus Bundle Showcase */
+    .bonus-img-wrap {
+      max-width: 720px;
+      margin: 0 auto 18px;
+      border-radius: 15px;
+      overflow: hidden;
+      border: 2px solid rgba(200, 155, 60, 0.55);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35);
+    }
+    .bonus-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .bonus-row {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      border-radius: 13px;
+      padding: 12px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .bonus-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .bonus-free {
+      font-size: 11px;
+      font-weight: 800;
+      color: #6EE7B7;
+      background: rgba(16, 185, 129, 0.2);
+      padding: 3px 9px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    /* Minimal 3-Step Strip */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .step-pill {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: var(--gold-400);
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-text {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    /* Short 3-Item FAQ */
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+      display: grid;
+      gap: 9px;
+    }
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+    .faq-plus {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold-500);
+      transition: transform 0.2s ease;
+    }
+    .faq-item.open .faq-plus { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 15px 13px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Compact Final CTA */
+    .final-cta {
+      background: linear-gradient(160deg, var(--navy-950), var(--navy-800));
+      color: var(--white);
+      border-radius: 18px;
+      padding: 24px 18px;
+      text-align: center;
+      border: 1px solid rgba(200, 155, 60, 0.45);
+      max-width: 720px;
+      margin: 26px auto 0;
+    }
+    .final-cta h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px;
+      margin: 0 0 14px;
+    }
+    .final-cta-btn {
+      width: 100%;
+      max-width: 340px;
+      padding: 15px 22px;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-950);
+      color: #94A3B8;
+      padding: 22px 0;
+      text-align: center;
+      font-size: 12.5px;
+    }
+    .site-footer a { color: var(--gold-400); text-decoration: underline; }
+
+    /* Sticky Bottom Bar */
+    .sticky-bottom {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -6px 22px rgba(15, 37, 68, 0.12);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    }
+    .sticky-bottom-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sticky-price { display: flex; align-items: baseline; gap: 7px; }
+    .sticky-now { font-size: 22px; font-weight: 800; color: var(--navy-900); line-height: 1; }
+    .sticky-old { font-size: 13px; color: #94A3B8; text-decoration: line-through; }
+    .sticky-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .sticky-btn { padding: 12px 22px; font-size: 15px; white-space: nowrap; flex-shrink: 0; }
+
+    /* Centered Android Toast above Bottom Bar */
+    .toast {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      margin: 0 auto;
+      bottom: calc(92px + env(safe-area-inset-bottom));
+      z-index: 44;
+      background: rgba(255, 255, 255, 0.98);
+      border: 1px solid rgba(200, 155, 60, 0.55);
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(15, 37, 68, 0.18);
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 340px;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+    .toast.hidden-toast { opacity: 0; transform: translateY(16px); pointer-events: none; }
+    .toast-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: var(--gold-400);
+      font-weight: 800;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .toast-info { min-width: 0; flex: 1; line-height: 1.3; }
+    .toast-buyer { font-size: 12.5px; font-weight: 700; color: var(--navy-900); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .toast-meta { font-size: 11px; color: var(--emerald); font-weight: 600; }
+    .toast-close { font-size: 18px; color: #94A3B8; padding: 2px 6px; line-height: 1; }
+
+    /* Desktop Enhancements (Android < 768px untouched) */
+    @media (min-width: 768px) {
+      .container, .top-bar-inner, .header-inner { padding-left: 24px; padding-right: 24px; }
+      .header-inner { justify-content: flex-start; }
+      .hero { padding: 42px 0 48px; }
+      .hero-grid { grid-template-columns: 1.04fr 0.96fr; gap: 36px; align-items: start; }
+      .hero-media-col { order: 2; display: flex; flex-direction: column; gap: 14px; }
+      .hero-copy { order: 1; }
+      .hero h1 { font-size: 38px; }
+      .hero-desktop-extras { display: flex; flex-direction: column; gap: 12px; }
+      .hero-stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .hero-stat-card {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(200, 155, 60, 0.34);
+        border-radius: 12px;
+        padding: 12px 10px;
+        text-align: center;
+      }
+      .hero-stat-num { font-size: 17px; font-weight: 800; color: var(--gold-400); line-height: 1.15; }
+      .hero-stat-lbl { font-size: 11.5px; color: #CBD5E1; margin-top: 3px; font-weight: 500; }
+      .hero-quick-box {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 14px;
+        padding: 13px 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      .hero-quick-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #E2E8F0; font-weight: 500; }
+      .section { padding: 48px 0; }
+      .section-head h2 { font-size: 30px; }
+      .folder-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .steps-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .sticky-bottom-inner { justify-content: center; gap: 32px; }
+      .toast { left: 20px; right: auto; margin: 0; bottom: 92px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Single-Line Vedas-Style Countdown Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>🔥 OFFER ENDS IN</span>
+      <span id="countdown-timer" class="timer-digits">03 : 59 : 48</span>
+    </div>
+  </div>
+
+  <!-- 2. Minimal Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <img src="images/logo.png" width="34" height="34" alt="Indian Legal Drafts Pro" class="brand-logo" />
+        <span class="brand-name">Indian Legal Drafts Pro</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- 3. Clean Direct Hero -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-media-col">
+        <div class="hero-media">
+          <img src="images/hero.png" alt="200 Pro Indian Legal Drafts Bundle + 3 Free Bonuses" />
+        </div>
+        <!-- Desktop-only quick snapshot (hidden on Android) -->
+        <div class="hero-desktop-extras">
+          <div class="hero-stats-row">
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">200 .DOCX</div>
+              <div class="hero-stat-lbl">163 EN + 37 HI</div>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">8 Folders</div>
+              <div class="hero-stat-lbl">25 Drafts Each</div>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">3 Free PDFs</div>
+              <div class="hero-stat-lbl">Included Free</div>
+            </div>
+          </div>
+          <div class="hero-quick-box">
+            <div class="hero-quick-item"><span class="gold-check">✓</span><span>Updated to 2026 BNS, BNSS &amp; BSA Laws</span></div>
+            <div class="hero-quick-item"><span class="gold-check">✓</span><span>Ctrl+H Ready — Edit in MS Word in 2 Mins</span></div>
+            <div class="hero-quick-item"><span class="gold-check">✓</span><span>Instant Download • Lifetime Access</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <div class="hero-badges">
+          <span class="hero-pill">🔥 LIMITED TIME LEGAL BUNDLE OFFER</span>
+          <span class="hero-pill">📖 ENGLISH + HINDI • .DOCX EDITION</span>
+        </div>
+        <h1><span>200 Pro Indian Legal Drafts</span> — Ready in <span>2 Minutes</span></h1>
+        <ul class="hero-checks">
+          <li><span class="gold-check">✓</span><span>200 Editable MS Word Drafts (163 EN + 37 HI)</span></li>
+          <li><span class="gold-check">✓</span><span>8 Organized Folders • 25 Verified Drafts Each</span></li>
+          <li><span class="gold-check">✓</span><span>2026 BNS, BNSS &amp; BSA Updated</span></li>
+          <li><span class="gold-check">✓</span><span>+ 3 Free Pro Bonus PDFs Included</span></li>
+        </ul>
+        <div class="price-box">
+          <div class="price-row">
+            <div class="price-left">
+              <span class="price-now">₹99</span>
+              <span class="price-old">₹999</span>
+            </div>
+            <span class="save-badge">90% OFF TODAY</span>
+          </div>
+          <button type="button" data-checkout-btn class="btn-gold hero-cta-btn">
+            Buy Now — ₹99
+          </button>
+          <div class="trust-mini">
+            <span>✓ Instant Download</span>
+            <span>✓ Word &amp; Mobile</span>
+            <span>✓ Lifetime Access</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Ultra-Clean 8 Folders -->
+  <section id="inside" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What's Inside</span>
+        <h2>8 Organized Folders • 200 Drafts</h2>
+      </div>
+      <div class="folder-grid">
+        <div class="folder-card">
+          <div class="folder-icon">📩</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Legal Notices &amp; Recovery</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Cheque Bounce (s.138) • Recovery • Eviction</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🏠</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Property, Rent &amp; Sale Deeds</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Rent Agreement • Sale Deed • Gift Deed • GPA</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🏢</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Business, Startup &amp; NDA</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Mutual NDA • Partnership • MoU • Founders</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">💼</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Employment &amp; HR</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Offer Letter • Freelance • POSH • Franchise</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">⚖️</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Criminal &amp; Bail (BNS / BNSS)</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Anticipatory Bail • Regular Bail • FIR Quashing</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🛡️</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Civil, Consumer &amp; RERA</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Consumer Complaint • Cyber Fraud • RERA</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">📜</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Family, Will &amp; Divorce</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Mutual Divorce • Registered Will • Maintenance</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🇮🇳</div>
+          <div class="folder-body">
+            <div class="folder-top"><h3 class="folder-title">Affidavits, BSA 63 &amp; Hindi</h3><span class="folder-count">25 .docx</span></div>
+            <p class="folder-tags">Name Change • BSA s.63 Cert • 37 Hindi Drafts</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Vedas-Style 3 Free Bonuses Showcase -->
+  <section id="bonuses" class="section section-navy">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Included Free Today</span>
+        <h2>3 Free Pro Bonus PDFs</h2>
+      </div>
+      <div class="bonus-img-wrap">
+        <img src="images/bonuses.png" alt="3 Free Pro Bonus PDFs Included" />
+      </div>
+      <div class="bonus-list">
+        <div class="bonus-row">
+          <span class="bonus-name">1. BNS / BNSS / BSA Quick Reference Guide</span>
+          <span class="bonus-free">FREE</span>
+        </div>
+        <div class="bonus-row">
+          <span class="bonus-name">2. 105 AI Legal Drafting Prompts</span>
+          <span class="bonus-free">FREE</span>
+        </div>
+        <div class="bonus-row">
+          <span class="bonus-name">3. Zero-Mistake Court Filing Checklist</span>
+          <span class="bonus-free">FREE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 3-Step Strip -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Simple Workflow</span>
+        <h2>Ready in 3 Easy Steps</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-pill"><span class="step-num">1</span><span class="step-text">Pay ₹99 &amp; Download ZIP</span></div>
+        <div class="step-pill"><span class="step-num">2</span><span class="step-text">Edit Names with Ctrl+H</span></div>
+        <div class="step-pill"><span class="step-num">3</span><span class="step-text">Print or Send Instantly</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Short FAQ + Direct Final CTA -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Quick FAQ</span>
+        <h2>Common Questions</h2>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q"><span>Which languages are included?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">163 English + 37 Hindi Microsoft Word (.docx) files across 8 organized folders.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Are these updated to 2026 BNS, BNSS &amp; BSA?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Yes, all criminal, bail, and electronic evidence drafts use current BNS, BNSS &amp; BSA sections.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Can I edit on Android phone &amp; laptop?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Yes, every .docx opens directly in MS Word, Google Docs, or WPS Office on phone and PC.</div>
+        </div>
+      </div>
+
+      <div class="final-cta">
+        <h2>Get All 200 Drafts + 3 Free Bonuses</h2>
+        <button type="button" data-checkout-btn class="btn-gold final-cta-btn">Buy Now — ₹99</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      Indian Legal Drafts Pro (2026) • Support: <a href="mailto:vathss@gmail.com">vathss@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- Centered Android Social Proof Toast -->
+  <div id="social-proof-toast" class="toast hidden-toast">
+    <div id="toast-avatar" class="toast-avatar">RK</div>
+    <div class="toast-info">
+      <div id="toast-buyer" class="toast-buyer">Adv. Rajesh K. (Delhi)</div>
+      <div id="toast-meta" class="toast-meta">● Unlocked 200 Drafts + 3 Bonuses • 2m ago</div>
+    </div>
+    <button id="toast-close" type="button" class="toast-close" aria-label="Close">×</button>
+  </div>
+
+  <!-- Sticky Bottom Bar -->
+  <div class="sticky-bottom">
+    <div class="sticky-bottom-inner">
+      <div>
+        <div class="sticky-price">
+          <span class="sticky-now">₹99</span>
+          <span class="sticky-old">₹999</span>
+        </div>
+        <div class="sticky-sub">200 Drafts + 3 Free Bonuses</div>
+      </div>
+      <button type="button" data-checkout-btn class="btn-gold sticky-btn">Buy Now — ₹99</button>
+    </div>
+  </div>
+
+  <script>
+    const CHECKOUT_URL = "https://superprofile.bio/vp/medicals";
+    document.querySelectorAll("[data-checkout-btn]").forEach(btn => {
+      btn.addEventListener("click", () => { window.location.href = CHECKOUT_URL; });
+    });
+
+    // Countdown Timer (03 : 59 : 48 style like Vedas)
+    let remaining = 3 * 3600 + 59 * 60 + 48;
+    const timerEl = document.getElementById("countdown-timer");
+    function tick() {
+      const h = String(Math.floor(remaining / 3600)).padStart(2, "0");
+      const m = String(Math.floor((remaining % 3600) / 60)).padStart(2, "0");
+      const s = String(remaining % 60).padStart(2, "0");
+      timerEl.textContent = `${h} : ${m} : ${s}`;
+      if (remaining > 0) remaining--;
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // FAQ Accordion
+    document.querySelectorAll(".faq-q").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const item = btn.parentElement;
+        const wasOpen = item.classList.contains("open");
+        document.querySelectorAll(".faq-item").forEach(i => i.classList.remove("open"));
+        if (!wasOpen) item.classList.add("open");
+      });
+    });
+
+    // Social Proof Toast
+    const buyers = [
+      { init: "RK", name: "Adv. Rajesh K. (Delhi)", meta: "● Unlocked 200 Drafts + 3 Bonuses • 2m ago" },
+      { init: "PN", name: "Priya N. (Bengaluru)", meta: "● Unlocked 200 Drafts + 3 Bonuses • 4m ago" },
+      { init: "AV", name: "Amit V. (Mumbai)", meta: "● Unlocked 200 Drafts + 3 Bonuses • 7m ago" },
+      { init: "SM", name: "Sneha M. (Jaipur)", meta: "● Unlocked 200 Drafts + 3 Bonuses • 9m ago" },
+    ];
+    let bIdx = 0, toastClosed = false;
+    const toast = document.getElementById("social-proof-toast");
+    document.getElementById("toast-close").addEventListener("click", () => {
+      toastClosed = true;
+      toast.classList.add("hidden-toast");
+    });
+    function showToast() {
+      if (toastClosed) return;
+      const b = buyers[bIdx % buyers.length];
+      bIdx++;
+      document.getElementById("toast-avatar").textContent = b.init;
+      document.getElementById("toast-buyer").textContent = b.name;
+      document.getElementById("toast-meta").textContent = b.meta;
+      toast.classList.remove("hidden-toast");
+      setTimeout(() => { if (!toastClosed) toast.classList.add("hidden-toast"); }, 4800);
+    }
+    setTimeout(() => { showToast(); setInterval(showToast, 11000); }, 3500);
+  </script>
+</body>
+</html>
